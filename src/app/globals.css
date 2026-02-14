@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a192f;
+  --foreground: #ffffff;
+  /* Signum brand – blue & pink (from pitch deck) */
+  --signum-navy: #0a192f;
+  --signum-navy-card: #0d2137;
+  --signum-navy-light: #112240;
+  --signum-blue: #3b82f6;
+  --signum-blue-hover: #60a5fa;
+  --signum-blue-light: #93c5fd;
+  --signum-pink: #ec4899;
+  --signum-pink-hover: #f472b6;
+  --signum-pink-light: #f9a8d4;
+  --signum-white: #ffffff;
+  --signum-grey: #ccd6f6;
+  --signum-grey-dim: #8892b0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-signum-navy: var(--signum-navy);
+  --color-signum-navy-card: var(--signum-navy-card);
+  --color-signum-navy-light: var(--signum-navy-light);
+  --color-signum-blue: var(--signum-blue);
+  --color-signum-blue-hover: var(--signum-blue-hover);
+  --color-signum-blue-light: var(--signum-blue-light);
+  --color-signum-pink: var(--signum-pink);
+  --color-signum-pink-hover: var(--signum-pink-hover);
+  --color-signum-pink-light: var(--signum-pink-light);
+  --color-signum-white: var(--signum-white);
+  --color-signum-grey: var(--signum-grey);
+  --color-signum-grey-dim: var(--signum-grey-dim);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
