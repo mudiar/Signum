@@ -14,13 +14,13 @@ export default function Home() {
             <h1 className="mt-6 text-balance text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
               Give your athletes a voice.
               <span className="block text-signum-grey">
-                Turn narratives into culture shifting actions.
+                Turn narratives into culture-shifting actions.
               </span>
             </h1>
             <p className="mt-5 max-w-xl text-pretty text-base leading-relaxed text-signum-grey sm:text-lg">
               Signum is an AI powered platform that translates athletes&apos;
               anonymous narratives into actionable insights that improve team
-              culture, wellbeing, and on field performance.
+              culture, wellbeing, and on-field performance.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
@@ -52,11 +52,10 @@ export default function Home() {
 
           <div className="rounded-3xl border border-signum-pink/20 bg-gradient-to-b from-signum-blue/15 via-signum-navy-card to-signum-navy p-6 shadow-[0_0_60px_rgba(59,130,246,0.15)] md:p-7">
             <h2 className="text-sm font-semibold text-signum-white">
-              Team Culture Health Snapshot
+              Team Culture Snapshot
             </h2>
             <p className="mt-2 text-xs text-signum-grey-dim">
-              Anonymous athlete narratives, synthesized into a clear, coachable
-              dashboard.
+              Anonymous athlete narratives, synthesized into a clear, coach-ready dashboard.
             </p>
             <div className="mt-6 grid grid-cols-2 gap-4 text-sm">
               <div className="rounded-2xl bg-signum-navy-light/80 p-4">
@@ -131,6 +130,11 @@ export default function Home() {
               portal, and performance climbs, so does the cost of missing what
               your athletes are actually experiencing.
             </p>
+            <blockquote className="mt-6 border-l-2 border-signum-pink/50 pl-5 text-base font-medium leading-snug text-signum-white">
+              &ldquo;Nearly 1 in 5 U.S. college athletes reports abusive
+              supervision by their coaches.&rdquo;
+              <sup className="ml-0.5 font-normal text-signum-grey-dim" aria-label="Footnote">*</sup>
+            </blockquote>
           </div>
           <div className="grid gap-4 text-sm sm:grid-cols-2">
             <div className="rounded-2xl bg-signum-navy/80 p-4 ring-1 ring-white/10">
@@ -148,12 +152,17 @@ export default function Home() {
                 The cost for programs
               </p>
               <ul className="mt-3 space-y-2 text-signum-grey">
-                <li>• 1 in 5 NCAA athletes report abusive supervision.</li>
+                <li>• Nearly 1 in 5 report abusive supervision.</li>
                 <li>• Erosion of trust and locker room fractures.</li>
                 <li>• Increased transfer risk and retention challenges.</li>
               </ul>
             </div>
           </div>
+          <p className="mt-6 text-[11px] leading-relaxed text-signum-grey-dim">
+            * Based on survey research published in the British Journal of
+            Sports Medicine reporting that approximately 18–19% of NCAA
+            athletes experienced abusive supervision (BMJ Group, 2025).
+          </p>
         </section>
 
         {/* Solution overview */}
@@ -368,7 +377,7 @@ export default function Home() {
             </div>
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
-                href="mailto:hello@signum.ai?subject=Request%20a%20Signum%20demo"
+                href="mailto:ytuakli@stanford.edu,mudiar@alumni.stanford.edu?subject=Request%20a%20Signum%20demo"
                 className="inline-flex items-center justify-center rounded-full bg-signum-pink px-6 py-3 text-sm font-semibold text-white transition hover:bg-signum-pink-hover"
               >
                 Request a demo
