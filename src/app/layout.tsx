@@ -17,6 +17,10 @@ export const metadata: Metadata = {
   title: "Signum – Athlete-centered culture intelligence",
   description:
     "Signum is an AI-powered platform that translates athletes’ anonymous narratives into actionable insights to improve team culture, wellbeing, and performance.",
+  icons: {
+    icon: "/images/product/logofinal.png",
+    apple: "/images/product/logofinal.png",
+  },
 };
 
 export default function RootLayout({
